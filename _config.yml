@@ -1,0 +1,27 @@
+title: DSIL 2026
+author: Seoyon Choe
+description: >-
+  Research notes, tool guides, and project logs from KAIST DSIL.
+
+# Production: project site served at https://starlight345.github.io/dsil-blog/
+# (change `baseurl` if you name the repository something other than `dsil-blog`)
+url: "https://starlight345.github.io"
+baseurl: "/dsil-blog"
+
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+show_excerpts: true
+
+minima:
+  date_format: "%b %-d, %Y"
+  skin: classic
+
+# Exclude dev files from the build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - README.md
